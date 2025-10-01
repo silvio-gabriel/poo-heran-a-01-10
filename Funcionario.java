@@ -10,7 +10,7 @@ public class Funcionario {
 
 //	construtor 
 
-	public Funcionario(String nome, String cpf, double salario, String cargo, String departamento) {
+	public Funcionario(String nome, String cpf, Double salario, String cargo, String departamento) {
 		this.nome = nome;
 		this.cpf = cpf;
 		this.salario = salario;
